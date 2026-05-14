@@ -1,0 +1,6 @@
+# Build artifacts
+finora-api.exe
+finora-api
+
+# Local secrets
+.env
